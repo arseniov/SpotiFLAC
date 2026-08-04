@@ -723,7 +723,7 @@ func (q *QobuzDownloader) DownloadTrackWithISRC(isrc, outputDir, quality, filena
 
 	metadata := Metadata{
 		Title:       trackTitle,
-		Artist:      artists,
+		Artist:      spotifyAlbumArtist,
 		Album:       albumTitle,
 		AlbumArtist: spotifyAlbumArtist,
 		Date:        spotifyReleaseDate,

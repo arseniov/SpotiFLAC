@@ -182,7 +182,7 @@ func finalizeTidalDownload(outputFilename, spotifyTrackName, spotifyArtistName, 
 
 	metadata := Metadata{
 		Title:       trackTitle,
-		Artist:      artistName,
+		Artist:      spotifyAlbumArtist,
 		Album:       albumTitle,
 		AlbumArtist: spotifyAlbumArtist,
 		Date:        spotifyReleaseDate,

@@ -446,7 +446,7 @@ func (a *AmazonDownloader) DownloadByURL(amazonURL, outputDir, quality, filename
 
 	metadata := Metadata{
 		Title:       spotifyTrackName,
-		Artist:      spotifyArtistName,
+		Artist:      spotifyAlbumArtist,
 		Album:       spotifyAlbumName,
 		AlbumArtist: spotifyAlbumArtist,
 		Date:        spotifyReleaseDate,
