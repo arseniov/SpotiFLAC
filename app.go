@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/afkarxyz/SpotiFLAC/backend"
+	"github.com/arseniov/SpotiFLAC/v7/backend"
 
 	"github.com/wailsapp/wails/v2/pkg/runtime"
 )

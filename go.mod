@@ -1,4 +1,4 @@
-module github.com/afkarxyz/SpotiFLAC
+module github.com/arseniov/SpotiFLAC/v7
 
 go 1.26
 
